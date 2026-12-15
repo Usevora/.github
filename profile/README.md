@@ -1,5 +1,3 @@
-<p align="center"><img src="logo.png" width="420" alt="Tenjiku Interactive"></p>
-
 # Tenjiku Interactive
 
 **Tools and games, built with care.**
