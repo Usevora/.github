@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="400" alt="Tenjiku Interactive"></p>
+<p align="center"><img src="logo.png" width="420" alt="Tenjiku Interactive"></p>
 
 # Tenjiku Interactive
 
