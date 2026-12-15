@@ -1,27 +1,22 @@
-# Usevora
+<p align="center"><img src="logo.png" width="120" alt="Tenjiku Interactive"></p>
 
-**Simple tools. Done well.**
+# Tenjiku Interactive
 
-Free, practical, privacy-friendly tools that run right in your browser. No sign-ups, no uploads, no clutter.
+**Tools and games, built with care.**
 
-## 🧰 Tools
+Tenjiku (天竺) is the old Japanese name for India. We're an independent studio making interactive things for the browser: useful tools, and games that are fun to play with friends.
 
-- **Image Compressor**: shrink image file sizes without a visible quality drop
-- **Image Resizer**: resize images to the exact dimensions you need
-- **Word Counter**: count words, characters, and reading time
-- **JSON Formatter**: format, validate, and clean up JSON
-- **Base64 Encoder/Decoder**: convert text to and from Base64
+## 🚀 Projects
 
-## 🔒 Our approach
+Coming soon.
 
-- **Free** to use
-- **Private** by design: your data stays in your browser
-- **Simple**: each tool does one thing and does it well
+## 🧭 How we work
 
-## 🌐 Website
+- **Browser first**: everything runs in the browser, with nothing to install
+- **Private by design**: your data stays with you
+- **Small and polished**: fewer features, done well
 
-Try the tools at **[usevora.github.io](https://usevora.github.io)**
+## 🤝 Get involved
 
-## ☕ Support
-
-If Usevora saves you time, you can support the project with a coffee. (Link coming soon.)
+- Found a bug or have an idea? Open an issue on the relevant repo.
+- Want to contribute? Pull requests are welcome.
